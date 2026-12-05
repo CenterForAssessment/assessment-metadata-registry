@@ -8,11 +8,15 @@
     "entered_at": "2026-09-01",
     "last_verified_at": null,
     "verified_by": null,
-    "changed_from_prior": null
+    "changed_from_prior": "2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.)"
   },
   "source_documents": [
     {
       "title": "SGP::SGPstateData Indiana Achievement$Cutscores (historical commented ISTEP block)",
+      "url": null
+    },
+    {
+      "title": "Maintainer statement 2026-12-04: ISTEP, ISTEP+ and ILEARN ELA/Mathematics are vertical scales (grades 3-8); scale changes in 2015 and 2019",
       "url": null
     }
   ],
@@ -55,7 +59,7 @@
     {
       "id": "ELA",
       "label": "English/Language Arts",
-      "vertical_scale": false,
+      "vertical_scale": true,
       "scale_name": "ISTEP ELA scale",
       "enrollment": {
         "intended_enrollment_grade": "fixed",
@@ -73,7 +77,7 @@
     {
       "id": "MATHEMATICS",
       "label": "Mathematics",
-      "vertical_scale": false,
+      "vertical_scale": true,
       "scale_name": "ISTEP Mathematics scale",
       "enrollment": {
         "intended_enrollment_grade": "fixed",

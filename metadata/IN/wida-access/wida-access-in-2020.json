@@ -6,7 +6,7 @@
     "entered_by": "ai:amr-harness",
     "entered_at": "2026-07-10",
     "last_verified_at": null,
-    "changed_from_prior": "Structural authoring pass: content_areas expanded from ELP_COMPOSITE alone to the four WIDA language domains plus the three reported composites; enrollment.enrolled_grades_tested populated (K-12); measurement.elp and source_documents added. cutscores, scale_bounds and comparability deliberately NOT authored -- no official source in hand. status remains draft.",
+    "changed_from_prior": "Structural authoring pass: content_areas expanded from ELP_COMPOSITE alone to the four WIDA language domains plus the three reported composites; enrollment.enrolled_grades_tested populated (K-12); measurement.elp and source_documents added. cutscores, scale_bounds and comparability deliberately NOT authored -- no official source in hand. status remains draft. | 2026-12-04: comparability block added (scale_transition false; vertical scale confirmed by the maintainer, \"Vertical; 2026 a transition (Recommended)\").",
     "source_citation": "Indiana DOE, 'Exit Criteria for English Learners Guidance 2025-2026' (pub. Apr 2025); ESSA State Plan amendment approved summer 2024. Overall-composite auto-exit at 5.0. Per-grade Overall-composite cutscores (OLD WIDA scale, <= 2025) carried in SGP::SGPstateData[['WIDA_IN']]."
   },
   "source_documents": [
@@ -17,6 +17,10 @@
     {
       "title": "WIDA Consortium member page: Indiana",
       "url": "https://wida.wisc.edu/memberships/consortium/in"
+    },
+    {
+      "title": "WIDA/CAL Annual Technical Report 16A Part 2, ACCESS for ELLs Series 501 Online (2019-2020), section 1.2.1, PDF p. 71: \"as ACCESS is vertically scaled\"",
+      "url": "https://www.in.gov/doe/files/ACCESS-ATR-Series-501-Online-Redacted.pdf"
     }
   ],
   "jurisdiction": {
@@ -536,5 +540,12 @@
       }
     }
   },
-  "cutscores_provenance": "Overall-composite (ELP_COMPOSITE) per-grade level lower bounds, OLD WIDA scale (<= 2025), from SGP::SGPstateData[['WIDA_IN']]; scale_bounds are the documented WIDA ACCESS composite range (100-600, provisional)."
+  "cutscores_provenance": "Overall-composite (ELP_COMPOSITE) per-grade level lower bounds, OLD WIDA scale (<= 2025), from SGP::SGPstateData[['WIDA_IN']]; scale_bounds are the documented WIDA ACCESS composite range (100-600, provisional).",
+  "comparability": {
+    "comparable_to_prior_year": true,
+    "scale_transition": false,
+    "prior_scale_name": "WIDA ACCESS scale (100-600)",
+    "administered": true,
+    "notes": "Administered (maintainer, in session 2026-12-05: \"Yes, administered (Recommended)\"; the ACCESS testing window closed before the March 2020 COVID-19 school closures). Same WIDA ACCESS vertical scale as 2019."
+  }
 }

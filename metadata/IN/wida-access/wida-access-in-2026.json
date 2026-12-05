@@ -1,0 +1,282 @@
+{
+  "schema_version": "amr.assessment.v2",
+  "status": "draft",
+  "source_confidence": "low",
+  "provenance": {
+    "entered_by": "ai:sgpc-harness",
+    "entered_at": "2026-12-04",
+    "last_verified_at": null,
+    "changed_from_prior": "New record: the reset scale (scale_transition true; maintainer 2026-12-04, \"Vertical; 2026 a transition (Recommended)\"). No levels, cuts or bounds until WIDA publishes them (October 2026).",
+    "source_citation": "WIDA news, 'How Standard Setting Impacts 2026 WIDA ACCESS Scores' (wida.wisc.edu)."
+  },
+  "source_documents": [
+    {
+      "title": "WIDA, How Standard Setting Impacts 2026 WIDA ACCESS Scores",
+      "url": "https://wida.wisc.edu/news/how-standard-setting-impacts-2026-wida-access-scores"
+    },
+    {
+      "title": "WIDA, What to Know about WIDA Assessments for the 2025-2026 School Year",
+      "url": "https://wida.wisc.edu/news/what-know-wida-assessments-2025-2026-school-year"
+    },
+    {
+      "title": "WIDA, Revising ACCESS",
+      "url": "https://wida.wisc.edu/revisingaccess"
+    }
+  ],
+  "jurisdiction": {
+    "id": "IN",
+    "name": "Indiana",
+    "type": "state"
+  },
+  "assessment_system": {
+    "id": "wida-access",
+    "name": "WIDA ACCESS",
+    "family": "WIDA-ACCESS",
+    "assessment_type": "elp"
+  },
+  "administration": {
+    "id": "wida-access-in-2026",
+    "year": "2026",
+    "vendor": "DRC",
+    "window": "annual",
+    "csem_ref": null
+  },
+  "assessment_program": {
+    "assessment_name": "WIDA ACCESS for ELLs",
+    "abbreviation": "ACCESS",
+    "organization": {
+      "name": "WIDA at the Wisconsin Center for Education Research, University of Wisconsin-Madison",
+      "abbreviation": "WIDA",
+      "url": "https://wida.wisc.edu"
+    }
+  },
+  "content_areas": [
+    {
+      "id": "LISTENING",
+      "label": "Listening",
+      "vertical_scale": true,
+      "scale_name": "WIDA scale",
+      "enrollment": {
+        "intended_enrollment_grade": "variable",
+        "enrolled_grades_tested": [
+          "K",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "note": "Grade-cluster (form) instrument -- see measurement.elp.grade_clusters. Scores, proficiency-level lookups, and accountability exit thresholds are interpreted by ENROLLED grade, not by cluster form."
+      }
+    },
+    {
+      "id": "SPEAKING",
+      "label": "Speaking",
+      "vertical_scale": true,
+      "scale_name": "WIDA scale",
+      "enrollment": {
+        "intended_enrollment_grade": "variable",
+        "enrolled_grades_tested": [
+          "K",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "note": "Grade-cluster (form) instrument -- see measurement.elp.grade_clusters. Scores, proficiency-level lookups, and accountability exit thresholds are interpreted by ENROLLED grade, not by cluster form."
+      }
+    },
+    {
+      "id": "READING",
+      "label": "Reading",
+      "vertical_scale": true,
+      "scale_name": "WIDA scale",
+      "enrollment": {
+        "intended_enrollment_grade": "variable",
+        "enrolled_grades_tested": [
+          "K",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "note": "Grade-cluster (form) instrument -- see measurement.elp.grade_clusters. Scores, proficiency-level lookups, and accountability exit thresholds are interpreted by ENROLLED grade, not by cluster form."
+      }
+    },
+    {
+      "id": "WRITING",
+      "label": "Writing",
+      "vertical_scale": true,
+      "scale_name": "WIDA scale",
+      "enrollment": {
+        "intended_enrollment_grade": "variable",
+        "enrolled_grades_tested": [
+          "K",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "note": "Grade-cluster (form) instrument -- see measurement.elp.grade_clusters. Scores, proficiency-level lookups, and accountability exit thresholds are interpreted by ENROLLED grade, not by cluster form."
+      }
+    },
+    {
+      "id": "ELP_COMPOSITE",
+      "label": "Overall (Composite)",
+      "vertical_scale": true,
+      "scale_name": "WIDA scale",
+      "enrollment": {
+        "intended_enrollment_grade": "variable",
+        "enrolled_grades_tested": [
+          "K",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "note": "Grade-cluster (form) instrument -- see measurement.elp.grade_clusters. Scores, proficiency-level lookups, and accountability exit thresholds are interpreted by ENROLLED grade, not by cluster form."
+      }
+    },
+    {
+      "id": "ORAL",
+      "label": "Oral Language",
+      "vertical_scale": true,
+      "scale_name": "WIDA scale",
+      "enrollment": {
+        "intended_enrollment_grade": "variable",
+        "enrolled_grades_tested": [
+          "K",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "note": "Grade-cluster (form) instrument -- see measurement.elp.grade_clusters. Scores, proficiency-level lookups, and accountability exit thresholds are interpreted by ENROLLED grade, not by cluster form."
+      }
+    },
+    {
+      "id": "LITERACY",
+      "label": "Literacy",
+      "vertical_scale": true,
+      "scale_name": "WIDA scale",
+      "enrollment": {
+        "intended_enrollment_grade": "variable",
+        "enrolled_grades_tested": [
+          "K",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "note": "Grade-cluster (form) instrument -- see measurement.elp.grade_clusters. Scores, proficiency-level lookups, and accountability exit thresholds are interpreted by ENROLLED grade, not by cluster form."
+      }
+    }
+  ],
+  "measurement": {
+    "elp": {
+      "instrument": "ACCESS for ELLs Online",
+      "domains": [
+        "LISTENING",
+        "SPEAKING",
+        "READING",
+        "WRITING"
+      ],
+      "composites": {
+        "ELP_COMPOSITE": {
+          "label": "Overall",
+          "weights": {
+            "READING": 0.35,
+            "WRITING": 0.35,
+            "LISTENING": 0.15,
+            "SPEAKING": 0.15
+          }
+        },
+        "ORAL": {
+          "label": "Oral Language",
+          "weights": {
+            "LISTENING": 0.5,
+            "SPEAKING": 0.5
+          }
+        },
+        "LITERACY": {
+          "label": "Literacy",
+          "weights": {
+            "READING": 0.5,
+            "WRITING": 0.5
+          }
+        }
+      },
+      "grade_clusters": [
+        "K",
+        "1",
+        "2-3",
+        "4-5",
+        "6-8",
+        "9-12"
+      ],
+      "band_scheme": "WIDA proficiency levels on the reset scale: not yet published (October 2026)"
+    }
+  },
+  "comparability": {
+    "comparable_to_prior_year": false,
+    "scale_transition": true,
+    "prior_scale_name": "WIDA ACCESS scale (100-600, through 2024-25)",
+    "administered": true,
+    "notes": "The 2025-26 administration (store year 2026) is the first on WIDA's reset ACCESS scale, aligned to the 2020 Edition ELD Standards Framework: \"You should treat scale scores as a new baseline to measure growth as you cannot compare scale scores from previous years.\" Standard setting July 28-31, 2026; new proficiency levels due to states October 2026; for 2026 the new scale scores were converted to the old proficiency levels for accountability. Levels, cut scores and scale bounds on the new scale are not authored here until WIDA publishes them."
+  }
+}
