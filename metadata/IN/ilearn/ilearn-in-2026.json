@@ -3,25 +3,21 @@
   "status": "draft",
   "source_confidence": "low",
   "provenance": {
-    "source_citation": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2026 / MATHEMATICS.2026: 2026 (new) standards expressed on the 2019 ILEARN scale via equipercentile equating (SGP_Sandbox/Indiana_2026_ILEARN_Scale_Change). Official new-scale cuts (ELA.2026.NEW_SCALE / MATHEMATICS.2026.NEW_SCALE) are commented and are for analyses reported on the new scale (>=2027), not this transition year. IDOE announced SBOE review of new cut scores on 2026-08-11 (weekly announcement); a public numeric PDF for the equated old-scale cuts was not located this session.",
+    "source_citation": "IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11).",
     "entered_by": "ai:sgpc-harness",
     "entered_at": "2026-09-01",
     "last_verified_at": null,
     "verified_by": null,
-    "changed_from_prior": "New 2026 academic standards expressed on the 2019 ILEARN scale via equipercentile equating. Score scale is unchanged; cuts moved."
+    "changed_from_prior": "2026-12-04: rebuilt on the new 2026 vertical reporting scale (scale_transition true; official cuts and LOSS/HOSS from IDOE 2026-08-11), at the maintainer's answers \"Vertical; 2026 a new scale (Recommended)\" and \"the 2026 data is the data on the new scale\". Status stays draft (G7)."
   },
   "source_documents": [
     {
-      "title": "SGP::SGPstateData Indiana Achievement$Cutscores (ELA.2026 / MATHEMATICS.2026)",
-      "url": null
+      "title": "IDOE, ILEARN Reporting Scale, Performance Levels, and Cut Scores (published 2026-08-11)",
+      "url": "https://www.in.gov/doe/students/assessment/assessment-files/ILEARN%20Reporting%20Scale,%20Performance%20Levels,%20and%20Cut%20Scores.pdf"
     },
     {
       "title": "IDOE Knowledge Hub weekly announcement (2026-06-12) — SBOE cut-score review 2026-08-11",
       "url": "https://idoe.atlassian.net/wiki/spaces/IKHTV/pages/2793897985/06+12+2026+Weekly+Announcement"
-    },
-    {
-      "title": "IDOE ILEARN Cut Scores 2019 (prior scale LOSS/HOSS)",
-      "url": "https://www.in.gov/doe/files/ILEARN-Cut-Scores.pdf"
     }
   ],
   "jurisdiction": {
@@ -51,20 +47,20 @@
       "url": "https://www.in.gov/doe/"
     }
   },
-  "cutscores_provenance": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2026 / MATHEMATICS.2026: 2026 (new) standards expressed on the 2019 ILEARN scale via equipercentile equating (SGP_Sandbox/Indiana_2026_ILEARN_Scale_Change). Official new-scale cuts (ELA.2026.NEW_SCALE / MATHEMATICS.2026.NEW_SCALE) are commented and are for analyses reported on the new scale (>=2027), not this transition year. IDOE announced SBOE review of new cut scores on 2026-08-11 (weekly announcement); a public numeric PDF for the equated old-scale cuts was not located this session. MAINTAINER ATTESTATION (Damian Betebenner, 2026-09-02): SGPstateData is AUTHORITATIVE for these cut scores. Its Indiana values were derived from IDOE documents and used operationally in production SGP analyses; much of that source documentation is no longer retrievable on the public web. A missing URL is therefore a documentation gap, not a provenance defect. See wiki/sources/sgpstatedata-operational-provenance.md.",
+  "cutscores_provenance": "IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (published 2026-08-11; PDF sha256 614d092bf1ba60e5...), ELA p. 1, Mathematics p. 2: the lowest scale score of Approaching, At and Above Proficiency on the new 2026 vertical reporting scales. Replaces the 2019-scale 'derived' cuts (SGPstateData ELA.2026 / MATHEMATICS.2026).",
   "comparability": {
-    "comparable_to_prior_year": true,
-    "scale_transition": false,
-    "prior_scale_name": "ILEARN ELA/Mathematics scale",
+    "comparable_to_prior_year": false,
+    "scale_transition": true,
+    "prior_scale_name": "ILEARN ELA/Mathematics vertical scale (2019-2025)",
     "administered": true,
-    "notes": "Score scale is still the 2019 ILEARN scale. Cuts are new-standard locations on that scale. Not a 2018→2019-style program/scale break."
+    "notes": "IDOE: \"Indiana developed new vertical reporting scales for English/Language Arts and Mathematics in Spring 2026\" (Reporting Scale document, p. 4), with performance standards updated from Spring 2026 to the 2023 Indiana Academic Standards. The maintainer confirmed on 2026-12-04 that the Indiana LONG's 2026 SCALE_SCORE is on the new scale (\"the 2026 data is the data on the new scale\"). Re-ingested 2026-12-05 from Indiana_Data_LONG_2026.Rdata (store source_sha256 bedc5bd8...); the maintainer confirmed its scores are on the new scale (\"Yes, new scale confirmed (Recommended)\")."
   },
   "content_areas": [
     {
       "id": "ELA",
       "label": "English/Language Arts",
-      "vertical_scale": false,
-      "scale_name": "ILEARN ELA scale (2019; 2026 standards equated onto it)",
+      "vertical_scale": true,
+      "scale_name": "ILEARN ELA vertical reporting scale (2026)",
       "enrollment": {
         "intended_enrollment_grade": "fixed",
         "enrolled_grades_tested": [
@@ -81,8 +77,8 @@
     {
       "id": "MATHEMATICS",
       "label": "Mathematics",
-      "vertical_scale": false,
-      "scale_name": "ILEARN Mathematics scale (2019; 2026 standards equated onto it)",
+      "vertical_scale": true,
+      "scale_name": "ILEARN Mathematics vertical reporting scale (2026)",
       "enrollment": {
         "intended_enrollment_grade": "fixed",
         "enrolled_grades_tested": [
@@ -120,164 +116,164 @@
   "cutscores": {
     "ELA": {
       "3": [
-        5356,
-        5460,
-        5547
+        364,
+        413,
+        456
       ],
       "4": [
-        5395,
-        5491,
-        5595
+        388,
+        434,
+        484
       ],
       "5": [
-        5419,
-        5521,
-        5623
+        398,
+        449,
+        503
       ],
       "6": [
-        5443,
-        5543,
-        5640
+        408,
+        462,
+        518
       ],
       "7": [
-        5458,
-        5559,
-        5657
+        418,
+        474,
+        530
       ],
       "8": [
-        5473,
-        5574,
-        5671
+        431,
+        484,
+        540
       ]
     },
     "MATHEMATICS": {
       "3": [
-        6356,
-        6426,
-        6534
+        468,
+        485,
+        512
       ],
       "4": [
-        6412,
-        6469,
-        6579
+        489,
+        505,
+        541
       ],
       "5": [
-        6443,
-        6509,
-        6603
+        505,
+        531,
+        573
       ],
       "6": [
-        6471,
-        6544,
-        6640
+        525,
+        561,
+        617
       ],
       "7": [
-        6469,
-        6562,
-        6657
+        549,
+        605,
+        669
       ],
       "8": [
-        6476,
-        6591,
-        6694
+        585,
+        661,
+        738
       ]
     }
   },
   "cutscores_source": {
     "ELA": {
-      "3": "derived",
-      "4": "derived",
-      "5": "derived",
-      "6": "derived",
-      "7": "derived",
-      "8": "derived"
+      "3": "official",
+      "4": "official",
+      "5": "official",
+      "6": "official",
+      "7": "official",
+      "8": "official"
     },
     "MATHEMATICS": {
-      "3": "derived",
-      "4": "derived",
-      "5": "derived",
-      "6": "derived",
-      "7": "derived",
-      "8": "derived"
+      "3": "official",
+      "4": "official",
+      "5": "official",
+      "6": "official",
+      "7": "official",
+      "8": "official"
     }
   },
   "scale_bounds": {
     "ELA": {
       "3": {
-        "loss": 5060,
-        "hoss": 5760,
+        "loss": 297,
+        "hoss": 509,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 1."
       },
       "4": {
-        "loss": 5090,
-        "hoss": 5810,
+        "loss": 302,
+        "hoss": 546,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 1."
       },
       "5": {
-        "loss": 5110,
-        "hoss": 5850,
+        "loss": 304,
+        "hoss": 583,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 1."
       },
       "6": {
-        "loss": 5130,
-        "hoss": 5870,
+        "loss": 307,
+        "hoss": 588,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 1."
       },
       "7": {
-        "loss": 5130,
-        "hoss": 5890,
+        "loss": 316,
+        "hoss": 597,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 1."
       },
       "8": {
-        "loss": 5150,
-        "hoss": 5920,
+        "loss": 318,
+        "hoss": 621,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 1."
       }
     },
     "MATHEMATICS": {
       "3": {
-        "loss": 6080,
-        "hoss": 6730,
+        "loss": 403,
+        "hoss": 552,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 2."
       },
       "4": {
-        "loss": 6100,
-        "hoss": 6800,
+        "loss": 414,
+        "hoss": 592,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 2."
       },
       "5": {
-        "loss": 6110,
-        "hoss": 6850,
+        "loss": 419,
+        "hoss": 644,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 2."
       },
       "6": {
-        "loss": 6110,
-        "hoss": 6870,
+        "loss": 423,
+        "hoss": 713,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 2."
       },
       "7": {
-        "loss": 6120,
-        "hoss": 6920,
+        "loss": 438,
+        "hoss": 794,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 2."
       },
       "8": {
-        "loss": 6120,
-        "hoss": 6950,
+        "loss": 453,
+        "hoss": 897,
         "source": "official",
-        "notes": "LOSS/HOSS from IDOE ILEARN Cut Scores PDF (updated 2019-08-26)."
+        "notes": "LOSS/HOSS from IDOE, 'ILEARN Reporting Scale, Performance Levels, and Cut Scores' (2026-08-11), p. 2."
       }
     }
   },
-  "notes": "2026 transition: scores in the Indiana LONG remain on the 2019 ILEARN scale (5000s/6100s); cuts are the new standards mapped onto that scale. Four-level labels match 2021–2025. Grade 10 cuts in SGPstateData (244/292, 271/339) are ISTEP+ Grade 10 leftovers and are not applied. Official new-scale cuts are not used here. ISTEP / ISTEP+ / ILEARN tested grades start at 3. The filed-not-fixed grade-encoding-split analysis (K vs 0) does not apply."
+  "notes": "2026 transition: new ILEARN vertical reporting scales for ELA and Mathematics (grades 3-8) and new performance standards, both from Spring 2026; scores are not comparable with 2019-2025 ILEARN scores. Cuts and LOSS/HOSS are IDOE's official new-scale values. ISTEP / ISTEP+ / ILEARN tested grades start at 3. The filed-not-fixed grade-encoding-split analysis (K vs 0) does not apply."
 }

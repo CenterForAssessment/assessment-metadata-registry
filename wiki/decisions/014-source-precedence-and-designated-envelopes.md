@@ -86,6 +86,11 @@ registry's short history.
 and the 2019 three-level collapse. A cell may be `source: official` inside a `draft`
 record; the two axes are independent by design (ADR-008 §5).
 
+> **Dated note (2026-12-04).** "Every Indiana ISTEP/ISTEP+/ILEARN record stays `status: draft`" described the records
+> when this ADR was written. Since then ten were promoted to `verified` by the maintainer (ISTEP+ 2015-2018, ILEARN 2019
+> and 2021-2025); ISTEP 2009-2014 and ILEARN 2026 stay `draft` (SGPc gate G7), and ILEARN 2020 is the not-administered
+> placeholder. This note changes no decision.
+
 **It does not assert that these are the true obtainable extrema.** D3 designates fitness
 for a purpose — rank-based growth analysis over a historical panel, where the envelope
 serves the margins crosswalk and the reported scale range, and where no percentile moves

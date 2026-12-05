@@ -4,6 +4,19 @@ Append-only, reverse-chronological. Newest entries on top.
 
 ---
 
+## [2026-12-04] author | Indiana scale facts: vertical scales, the 2026 ILEARN and WIDA transitions
+
+**Action:** sidecar corrections for the SGPc Indiana historical pipeline (SGPc-wiki `wi-20261204-pbh-metadata-facts`), each fact confirmed by the maintainer in session on 2026-12-04 (multiple choice).
+Pages updated: 26 sidecars under `metadata/IN/`, one new sidecar, `wiki/decisions/014-*` (a dated note).
+
+Key additions:
+- **ISTEP 2009-2014, ISTEP+ 2015-2018, ILEARN 2019 and 2021-2025:** ELA and MATHEMATICS `vertical_scale` true (was false). Maintainer: "ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019." ILEARN also cites its 2018-19 technical report (section 6.2). The existing 2015 and 2019 `scale_transition: true` stand. ISTEP+ grade 10 (2017-2018) is noted as outside the grades 3-8 scale.
+- **ILEARN 2026 (draft):** rebuilt on IDOE's new 2026 vertical reporting scales: `scale_transition` true, official cuts and LOSS/HOSS from "ILEARN Reporting Scale, Performance Levels, and Cut Scores" (2026-08-11), replacing the 2019-scale derived cuts. Maintainer: "the 2026 data is the data on the new scale".
+- **WIDA ACCESS 2017-2025:** a `comparability` block (scale_transition false; 2017's cut-score change was not a re-scale). **WIDA 2026** (new, draft): the reset scale, `scale_transition` true, no levels, cuts or bounds until WIDA publishes them.
+- **ADR-014:** a dated note that its "every Indiana record stays draft" is out of date.
+
+---
+
 ## [2026-11-24] lint | index status line refreshed
 
 **Action:** wiki correction, found by the SGPc vertical weave of 2026-11-24 (dataimago/SGPc-wiki#197).

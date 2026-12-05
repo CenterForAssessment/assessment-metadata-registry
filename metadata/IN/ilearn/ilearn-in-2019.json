@@ -8,7 +8,7 @@
     "entered_at": "2026-09-01",
     "last_verified_at": "2026-09-02",
     "verified_by": "Damian Betebenner",
-    "changed_from_prior": "New assessment system (ILEARN) replacing ISTEP+. Scale transition. 2019 operational labels are the 3-level collapse of the official 4-level IDOE scheme."
+    "changed_from_prior": "New assessment system (ILEARN) replacing ISTEP+. Scale transition. 2019 operational labels are the 3-level collapse of the official 4-level IDOE scheme. | 2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.) ILEARN: ILEARN 2018-2019 Annual Technical Report, Volume 1 (AIR/IDOE), Section 6.2, PDF p. 35: \"ELA and Mathematics were reported on a vertical scale\"."
   },
   "source_documents": [
     {
@@ -22,6 +22,14 @@
     {
       "title": "SGP::SGPstateData Indiana Achievement$Cutscores (ELA.2019 / MATHEMATICS.2019)",
       "url": null
+    },
+    {
+      "title": "Maintainer statement 2026-12-04: ISTEP, ISTEP+ and ILEARN ELA/Mathematics are vertical scales (grades 3-8); scale changes in 2015 and 2019",
+      "url": null
+    },
+    {
+      "title": "ILEARN 2018-2019 Annual Technical Report, Volume 1 (AIR/IDOE), Section 6.2, PDF p. 35: \"ELA and Mathematics were reported on a vertical scale\"",
+      "url": "https://www.in.gov/doe/files/ilearn-technical-report-2018-2019.pdf"
     }
   ],
   "jurisdiction": {
@@ -63,7 +71,7 @@
     {
       "id": "ELA",
       "label": "English/Language Arts",
-      "vertical_scale": false,
+      "vertical_scale": true,
       "scale_name": "ILEARN ELA scale",
       "enrollment": {
         "intended_enrollment_grade": "fixed",
@@ -82,7 +90,7 @@
     {
       "id": "MATHEMATICS",
       "label": "Mathematics",
-      "vertical_scale": false,
+      "vertical_scale": true,
       "scale_name": "ILEARN Mathematics scale",
       "enrollment": {
         "intended_enrollment_grade": "fixed",
