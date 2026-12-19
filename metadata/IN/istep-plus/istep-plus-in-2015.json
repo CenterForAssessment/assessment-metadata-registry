@@ -8,7 +8,7 @@
     "entered_at": "2026-09-01",
     "last_verified_at": "2026-09-02",
     "verified_by": "Damian Betebenner",
-    "changed_from_prior": "2015 ISTEP+ new academic standards and cut scores; not comparable to ISTEP 2014. | 2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.)"
+    "changed_from_prior": "2015 ISTEP+ new academic standards and cut scores; not comparable to ISTEP 2014. | 2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.) | 2026-12-19: primary IDOE source located. IDOE's 2015 ISTEP+ results report states for Grade 3 Mathematics \"The cut score of Pass is 425. The cut score of Pass+ is 480.\"; its Grades 4-8 Mathematics cuts match this record too. Source added; the cuts are unchanged. The SBOE's 2015-11-04 mode-adjustment memo is added for the 2015 online/paper scale-score adjustments (0-5 points)."
   },
   "source_documents": [
     {
@@ -22,6 +22,14 @@
     {
       "title": "Maintainer statement 2026-12-04: ISTEP, ISTEP+ and ILEARN ELA/Mathematics are vertical scales (grades 3-8); scale changes in 2015 and 2019",
       "url": null
+    },
+    {
+      "title": "IDOE, 2015 ISTEP+ results: accommodations, special education and English learners (cut scores by grade)",
+      "url": "https://www.in.gov/doe/files/accommodations-special-education-and-els.pdf"
+    },
+    {
+      "title": "Indiana SBOE, merged ISTEP+ 2015 mode-adjustment memo (2015-11-04)",
+      "url": "https://secure.in.gov/sboe/files/Merged_ISTEP_Memo.pdf"
     }
   ],
   "jurisdiction": {
