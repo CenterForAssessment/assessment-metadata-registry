@@ -3,12 +3,12 @@
   "status": "verified",
   "source_confidence": "high",
   "provenance": {
-    "source_citation": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). No IDOE numeric PDF for this year located (searched 2026-09-01); the 2015 grade 3-8 cuts this record uses are confirmed for Mathematics by IDOE's 2015 ISTEP+ results report (see istep-plus-in-2015).",
+    "source_citation": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). No IDOE numeric PDF for this year located (searched 2026-09-01); the 2015 grade 3-8 cuts this record uses are confirmed for ELA and Mathematics by IDOE's 2015 ISTEP+ results report (see istep-plus-in-2015).",
     "entered_by": "ai:sgpc-harness",
     "entered_at": "2026-09-01",
     "last_verified_at": "2026-09-02",
     "verified_by": "Damian Betebenner",
-    "changed_from_prior": "Same ISTEP+ 2015 cuts; grade 10 added. | 2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.) | 2026-12-21: cutscores_provenance and source_citation reworded to point to the IDOE 2015 report that confirms the 2015 Mathematics cuts (located 2026-12-19, see istep-plus-in-2015); wording only, the cuts are unchanged."
+    "changed_from_prior": "Same ISTEP+ 2015 cuts; grade 10 added. | 2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.) | 2026-12-21: cutscores_provenance and source_citation reworded to point to the IDOE 2015 report that confirms the 2015 Mathematics cuts (located 2026-12-19, see istep-plus-in-2015); wording only, the cuts are unchanged. | 2026-12-21: the IDOE 2015 report confirms the 2015 ELA cuts as well as the Mathematics cuts (checked against istep-plus-in-2015); wording only."
   },
   "source_documents": [
     {
@@ -51,7 +51,7 @@
       "url": "https://www.in.gov/doe/"
     }
   },
-  "cutscores_provenance": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). No IDOE numeric PDF for this year located (searched 2026-09-01); the 2015 grade 3-8 cuts this record uses are confirmed for Mathematics by IDOE's 2015 ISTEP+ results report (see istep-plus-in-2015). MAINTAINER ATTESTATION (Damian Betebenner, 2026-09-02): SGPstateData is AUTHORITATIVE for these cut scores. Its Indiana values were derived from IDOE documents and used operationally in production SGP analyses; much of that source documentation is no longer retrievable on the public web. A missing URL is therefore a documentation gap, not a provenance defect. See wiki/sources/sgpstatedata-operational-provenance.md.",
+  "cutscores_provenance": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). No IDOE numeric PDF for this year located (searched 2026-09-01); the 2015 grade 3-8 cuts this record uses are confirmed for ELA and Mathematics by IDOE's 2015 ISTEP+ results report (see istep-plus-in-2015). MAINTAINER ATTESTATION (Damian Betebenner, 2026-09-02): SGPstateData is AUTHORITATIVE for these cut scores. Its Indiana values were derived from IDOE documents and used operationally in production SGP analyses; much of that source documentation is no longer retrievable on the public web. A missing URL is therefore a documentation gap, not a provenance defect. See wiki/sources/sgpstatedata-operational-provenance.md.",
   "comparability": {
     "comparable_to_prior_year": true,
     "scale_transition": false,

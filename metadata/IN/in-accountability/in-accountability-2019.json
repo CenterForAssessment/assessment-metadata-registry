@@ -6,7 +6,7 @@
     "entered_by": "migration:sgpc-foundry-accountability",
     "entered_at": "2026-07-02",
     "last_verified_at": null,
-    "changed_from_prior": "2026-12-21: target provenance no longer says the cuts are PLACEHOLDER; the ILEARN cuts have been verified registry records since 2026-09-02. Wording only; no target, cut or status change.",
+    "changed_from_prior": "2026-12-21: target provenance no longer says the cuts are PLACEHOLDER; the ILEARN cuts have been verified registry records since 2026-09-02. Wording only; no target, cut or status change. | 2026-12-21: target provenance separates grades 3-8 (IDOE ILEARN PDF) from grade 10 (SGPstateData GRADE_10); wording only.",
     "source_citation": "Indiana DOE, 'Exit Criteria for English Learners Guidance 2025-2026' (pub. Apr 2025); ESSA State Plan amendment approved summer 2024. Overall-composite auto-exit at 5.0. Per-grade Overall-composite cutscores (OLD WIDA scale, <= 2025) carried in SGP::SGPstateData[['WIDA_IN']]."
   },
   "jurisdiction": {
@@ -30,7 +30,7 @@
       "semantics": "proficiency",
       "basis": "proficiency_boundary",
       "comparison": ">=",
-      "provenance": "Summative proficient cut; derived from cutscores + the achievement_levels proficient mask (basis=proficiency_boundary -- the scale score entering the first proficient level). No new numbers: the target inherits the sidecar cutscores provenance (the ILEARN cuts are verified: IDOE, 'ILEARN Cut Scores (Grades 3-8 and Biology)', SBOE approved 2019-07-25; see the ILEARN assessment record for the year)."
+      "provenance": "Summative proficient cut; derived from cutscores + the achievement_levels proficient mask (basis=proficiency_boundary -- the scale score entering the first proficient level). No new numbers: the target inherits the sidecar cutscores provenance (grades 3-8: the verified ILEARN cuts, IDOE, 'ILEARN Cut Scores (Grades 3-8 and Biology)', SBOE approved 2019-07-25; grade 10: the ISTEP+ Grade 10 hundreds-scale cuts from SGP::SGPstateData GRADE_10, as the ILEARN 2019 assessment record's provenance says)."
     },
     {
       "assessment_system_id": "ilearn",
@@ -39,7 +39,7 @@
       "semantics": "proficiency",
       "basis": "proficiency_boundary",
       "comparison": ">=",
-      "provenance": "Summative proficient cut; derived from cutscores + the achievement_levels proficient mask (basis=proficiency_boundary -- the scale score entering the first proficient level). No new numbers: the target inherits the sidecar cutscores provenance (the ILEARN cuts are verified: IDOE, 'ILEARN Cut Scores (Grades 3-8 and Biology)', SBOE approved 2019-07-25; see the ILEARN assessment record for the year)."
+      "provenance": "Summative proficient cut; derived from cutscores + the achievement_levels proficient mask (basis=proficiency_boundary -- the scale score entering the first proficient level). No new numbers: the target inherits the sidecar cutscores provenance (grades 3-8: the verified ILEARN cuts, IDOE, 'ILEARN Cut Scores (Grades 3-8 and Biology)', SBOE approved 2019-07-25; grade 10: the ISTEP+ Grade 10 hundreds-scale cuts from SGP::SGPstateData GRADE_10, as the ILEARN 2019 assessment record's provenance says)."
     },
     {
       "assessment_system_id": "wida-access",
