@@ -3,12 +3,12 @@
   "status": "verified",
   "source_confidence": "high",
   "provenance": {
-    "source_citation": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). IDOE's 2015 ISTEP+ results report (https://www.in.gov/doe/files/accommodations-special-education-and-els.pdf, located 2026-12-19) confirms the Mathematics cuts for grades 3-8 (Grade 3: Pass 425, Pass+ 480).",
+    "source_citation": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). IDOE's 2015 ISTEP+ results report (https://www.in.gov/doe/files/accommodations-special-education-and-els.pdf, located 2026-12-19) confirms every ELA and Mathematics cut for grades 3-8, in both its public- and non-public-school sections (checked 2026-12-21; e.g. Grade 3 Mathematics Pass 425, Pass+ 480).",
     "entered_by": "ai:sgpc-harness",
     "entered_at": "2026-09-01",
     "last_verified_at": "2026-09-02",
     "verified_by": "Damian Betebenner",
-    "changed_from_prior": "2015 ISTEP+ new academic standards and cut scores; not comparable to ISTEP 2014. | 2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.) | 2026-12-19: primary IDOE source located. IDOE's 2015 ISTEP+ results report states for Grade 3 Mathematics \"The cut score of Pass is 425. The cut score of Pass+ is 480.\"; its Grades 4-8 Mathematics cuts match this record too. Source added; the cuts are unchanged. The SBOE's 2015-11-04 mode-adjustment memo is added for the 2015 online/paper scale-score adjustments (0-5 points). | 2026-12-21: cutscores_provenance and source_citation updated to cite the IDOE report located 2026-12-19 (it was added to the sources then, but these two fields still said no IDOE PDF was located); wording only, the cuts are unchanged."
+    "changed_from_prior": "2015 ISTEP+ new academic standards and cut scores; not comparable to ISTEP 2014. | 2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.) | 2026-12-19: primary IDOE source located. IDOE's 2015 ISTEP+ results report states for Grade 3 Mathematics \"The cut score of Pass is 425. The cut score of Pass+ is 480.\"; its Grades 4-8 Mathematics cuts match this record too. Source added; the cuts are unchanged. The SBOE's 2015-11-04 mode-adjustment memo is added for the 2015 online/paper scale-score adjustments (0-5 points). | 2026-12-21: cutscores_provenance and source_citation updated to cite the IDOE report located 2026-12-19 (it was added to the sources then, but these two fields still said no IDOE PDF was located); wording only, the cuts are unchanged. | 2026-12-21: the IDOE 2015 report checked against this record: all 12 ELA and Mathematics cut pairs, grades 3-8, match in both its public- and non-public-school sections, so the provenance now says both subjects (it said Mathematics only). Its 2015 lowest/highest scale scores differ from this record's scale_bounds; kept, noted in notes and wiki/analyses/indiana-istep-plus-2015-scale-bounds.md. Wording only; no cut, bound or status change."
   },
   "source_documents": [
     {
@@ -24,7 +24,7 @@
       "url": null
     },
     {
-      "title": "IDOE, 2015 ISTEP+ results: accommodations, special education and English learners (cut scores by grade)",
+      "title": "IDOE, ISTEP+ Spring 2015 Disaggregation Summary: accommodations, special education and English learners (cut scores and lowest/highest scale scores by grade)",
       "url": "https://www.in.gov/doe/files/accommodations-special-education-and-els.pdf"
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://www.in.gov/doe/"
     }
   },
-  "cutscores_provenance": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). IDOE's 2015 ISTEP+ results report (https://www.in.gov/doe/files/accommodations-special-education-and-els.pdf, located 2026-12-19) confirms the Mathematics cuts for grades 3-8 (Grade 3: Pass 425, Pass+ 480). MAINTAINER ATTESTATION (Damian Betebenner, 2026-09-02): SGPstateData is AUTHORITATIVE for these cut scores. Its Indiana values were derived from IDOE documents and used operationally in production SGP analyses; much of that source documentation is no longer retrievable on the public web. A missing URL is therefore a documentation gap, not a provenance defect. See wiki/sources/sgpstatedata-operational-provenance.md.",
+  "cutscores_provenance": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), ELA.2015 / MATHEMATICS.2015 blocks. Indiana State Board of Education set the 2015 ISTEP+ pass line on 2015-10-28 (IndyStar; Chalkbeat). IDOE's 2015 ISTEP+ results report (https://www.in.gov/doe/files/accommodations-special-education-and-els.pdf, located 2026-12-19) confirms every ELA and Mathematics cut for grades 3-8, in both its public- and non-public-school sections (checked 2026-12-21; e.g. Grade 3 Mathematics Pass 425, Pass+ 480). MAINTAINER ATTESTATION (Damian Betebenner, 2026-09-02): SGPstateData is AUTHORITATIVE for these cut scores. Its Indiana values were derived from IDOE documents and used operationally in production SGP analyses; much of that source documentation is no longer retrievable on the public web. A missing URL is therefore a documentation gap, not a provenance defect. See wiki/sources/sgpstatedata-operational-provenance.md.",
   "comparability": {
     "comparable_to_prior_year": false,
     "scale_transition": true,
@@ -275,5 +275,5 @@
       }
     }
   },
-  "notes": "ISTEP+ three-level scheme (Did Not Pass / Pass / Pass +) after the 2015 college-and-career-ready standards reset. ISTEP / ISTEP+ / ILEARN tested grades start at 3. The filed-not-fixed grade-encoding-split analysis (K vs 0) does not apply."
+  "notes": "ISTEP+ three-level scheme (Did Not Pass / Pass / Pass +) after the 2015 college-and-career-ready standards reset. ISTEP / ISTEP+ / ILEARN tested grades start at 3. The filed-not-fixed grade-encoding-split analysis (K vs 0) does not apply. IDOE's 2015 report gives the 2015 lowest/highest obtainable scale score for each grade (e.g. ELA grade 3 200-800, Mathematics grade 3 185-690), which differ at some ends from this record's scale_bounds: those are the observed 2009-2018 envelope the maintainer designated official on 2026-09-02 (ADR-014), and they stay the values of record (maintainer, 2026-12-21). See wiki/analyses/indiana-istep-plus-2015-scale-bounds.md."
 }

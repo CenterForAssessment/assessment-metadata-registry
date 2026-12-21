@@ -4,6 +4,13 @@ Append-only, reverse-chronological. Newest entries on top.
 
 ---
 
+## [2026-12-21] analysis | ISTEP+ 2015: the IDOE report checked against the record
+
+**Action:** downloaded IDOE's ISTEP+ Spring 2015 Disaggregation Summary (the PDF #44 added) and compared it with `istep-plus-in-2015`. All 12 ELA and Mathematics cut pairs, grades 3-8, match; the provenance of 2015-2018 now says both subjects. Its per-grade lowest/highest scale scores differ from the designated scale_bounds; kept by the maintainer's decision, filed as [[indiana-istep-plus-2015-scale-bounds]]. Also: the ILEARN 2019 target provenance separates grades 3-8 (IDOE PDF) from grade 10 (SGPstateData GRADE_10).
+Pages updated: `metadata/IN/istep-plus/istep-plus-in-{2015..2018}.json`, `metadata/IN/in-accountability/in-accountability-2019.json`, new `wiki/analyses/indiana-istep-plus-2015-scale-bounds.md`, `wiki/index.md`.
+
+---
+
 ## [2026-12-04] author | Indiana scale facts: vertical scales, the 2026 ILEARN and WIDA transitions
 
 **Action:** sidecar corrections for the SGPc Indiana historical pipeline (SGPc-wiki `wi-20261204-pbh-metadata-facts`), each fact confirmed by the maintainer in session on 2026-12-04 (multiple choice).
