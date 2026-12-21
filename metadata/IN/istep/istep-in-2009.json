@@ -1,13 +1,13 @@
 {
   "schema_version": "amr.assessment.v2",
-  "status": "draft",
-  "source_confidence": "low",
+  "status": "verified",
+  "source_confidence": "high",
   "provenance": {
     "source_citation": "SGP::SGPstateData[['IN']][['Achievement']][['Cutscores']] (DBetebenner/SGPstateData; maintainer paste 2026-09-01), historical commented ELA= / MATHEMATICS= blocks (2 cuts, Did Not Pass / Pass / Pass +). Independent IDOE PDF not located this session.",
     "entered_by": "ai:sgpc-harness",
     "entered_at": "2026-09-01",
-    "last_verified_at": null,
-    "verified_by": null,
+    "last_verified_at": "2026-12-21",
+    "verified_by": "Damian Betebenner",
     "changed_from_prior": "2026-12-04: content_areas ELA and MATHEMATICS vertical_scale set true (was false). Maintainer statement, Damian Betebenner, in session 2026-12-04 (SGPc-wiki wi-20261204-pbh-metadata-facts): \"ISTEP, ISTEP+ and ILEARN are all vertical. There are however scale changes that occur in 2015 and in 2019.\" (Student growth plots for 2009-2014 show the increasing background that is drawn only against a vertical scale.) | 2026-12-19: level-cut evidence for promotion (G7). In the SGPc-foundry store audit signed off for Phase 7 (store-635fc8a1876af83c, 2026-12-10), the delivered ACHIEVEMENT_LEVEL in the Indiana LONG reproduces exactly from these cuts in every grade and content area, and metadata_vs_registry passes. The delivered levels are not derived from the registry cuts (evidence and the maintainer's 2026-12-19 decision on SGPc-wiki wi-20261204-pbh-metadata-facts), so the match corroborates the cuts. Status stays draft: promotion is the maintainer's."
   },
   "source_documents": [
